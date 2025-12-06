@@ -1,0 +1,17 @@
+# Python/cache
+__pycache__/
+*.pyc
+.venv/
+
+# Large training artifacts
+# runs/checkpoints/
+# *.pt
+# runs/metrics.csv
+
+# Local assets/zips
+# playing_cards/scene.stl
+playing_cards.zip
+IERG4320-Project.zip
+
+# Streamlit caches
+.streamlit/
